@@ -3,16 +3,16 @@
   "content_id": "oop-python",
   "content_version": "1.0.0",
   "course_commit": "b16f5f599dca6e979ff3e2cce0c94661d670561f",
-  "generated_at": "2026-12-17T09:07:52Z",
+  "generated_at": "2026-12-17T09:09:29Z",
   "installation_id": "22c27145-b07d-45b8-9b9f-7ae445f86880",
   "integrity_flags": [],
-  "log_head_hash": "4fe2aa57c936c29a557478542d9d3dc115dac551988589a80ae96baceb9804f5",
-  "log_head_seq": 88,
-  "previous_commit": "52dfb46ecf5de41c5ab3cbe9d2f20b2adbdd2a5c",
-  "previous_snapshot_hash": "cd57b1f8c87d723c7bbbe920a6e50a69cf48354f522a1738218e0ff365be5e70",
+  "log_head_hash": "f7e91c13f5e7c3c5661948cf8361239fd3aba45e83fc46cc50a2132ee2c1159a",
+  "log_head_seq": 90,
+  "previous_commit": "fb67125b481f45d94b303f9a1070ece32019218e",
+  "previous_snapshot_hash": "7c07859fbda7d8afca8f666173909e6ac0a1768b3cb48651c935edee13edad81",
   "sealed_count": 0,
   "sealed_head_sha256": null,
-  "snapshot_id": "2218e2ac-9127-42ca-9d71-310e5a394b98",
+  "snapshot_id": "68ffbac4-68b4-443c-8b06-257628afdc18",
   "snapshot_schema_version": "1.0",
   "summary": {
     "achievements": [
@@ -492,9 +492,12 @@
           },
           {
             "activity_id": "m4-fix-abstract",
-            "attempts": 0,
-            "best_score": null,
-            "passed": false
+            "attempts": 1,
+            "best_score": {
+              "max": 2,
+              "score": 2
+            },
+            "passed": true
           },
           {
             "activity_id": "m4-library-step4",
@@ -504,9 +507,12 @@
           },
           {
             "activity_id": "m4-match-isa-hasa",
-            "attempts": 0,
-            "best_score": null,
-            "passed": false
+            "attempts": 1,
+            "best_score": {
+              "max": 4,
+              "score": 4
+            },
+            "passed": true
           },
           {
             "activity_id": "m4-predict-abstract",
@@ -551,7 +557,7 @@
             "passed": true
           }
         ],
-        "activities_passed": 6,
+        "activities_passed": 8,
         "activities_total": 15,
         "best_assessment": null,
         "module_id": "m4-polymorphism-abstraction"
@@ -765,7 +771,7 @@
         "module_id": "m6-advanced"
       }
     ],
-    "xp_total": 273
+    "xp_total": 285
   },
   "work_files": [
     "work/m1-classes-objects/m1-bank-account.py",
@@ -779,6 +785,7 @@
     "work/m3-inheritance/m3-mixin.py",
     "work/m3-inheritance/m3-payroll.py",
     "work/m3-inheritance/m3-unique-list.py",
+    "work/m4-polymorphism-abstraction/m4-fix-abstract.py",
     "work/m4-polymorphism-abstraction/m4-shapes.py"
   ]
 }
