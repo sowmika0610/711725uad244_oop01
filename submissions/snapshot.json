@@ -3,16 +3,16 @@
   "content_id": "oop-python",
   "content_version": "1.0.0",
   "course_commit": "b16f5f599dca6e979ff3e2cce0c94661d670561f",
-  "generated_at": "2026-12-17T08:03:55Z",
+  "generated_at": "2026-12-17T08:05:29Z",
   "installation_id": "22c27145-b07d-45b8-9b9f-7ae445f86880",
   "integrity_flags": [],
-  "log_head_hash": "f3f0f3b6cfdbe6aa4d7783c1a1bc159df9267b2355bea34ca4217162ff6cd698",
-  "log_head_seq": 11,
-  "previous_commit": "c1a39f39f178f59d878fd13697df7d5930f00cbb",
-  "previous_snapshot_hash": "bbe2597407cca25e5b2101add3a7e0ba8177a8117a2264dc16c06565aad7e576",
+  "log_head_hash": "0493a82079159b73e99d23c0360ae80ebac487ff9663143396681d4c00dbb14e",
+  "log_head_seq": 12,
+  "previous_commit": "550d3acfd05a0cc8921a0d3e759162daec7e278c",
+  "previous_snapshot_hash": "3442d2d48310c740647b8a00b2508e9c57cee3ab401b7c4c0aa76b8ed6467de7",
   "sealed_count": 0,
   "sealed_head_sha256": null,
-  "snapshot_id": "1daa17dc-09c1-403e-8a6b-ac0762d07632",
+  "snapshot_id": "16e2f2a9-9c55-4e6c-a052-976402d7053b",
   "snapshot_schema_version": "1.0",
   "summary": {
     "achievements": [
@@ -116,9 +116,12 @@
           },
           {
             "activity_id": "m1-rectangle",
-            "attempts": 0,
-            "best_score": null,
-            "passed": false
+            "attempts": 1,
+            "best_score": {
+              "max": 2,
+              "score": 2
+            },
+            "passed": true
           },
           {
             "activity_id": "m1-why-oop",
@@ -130,7 +133,7 @@
             "passed": true
           }
         ],
-        "activities_passed": 5,
+        "activities_passed": 6,
         "activities_total": 15,
         "best_assessment": null,
         "module_id": "m1-classes-objects"
@@ -632,9 +635,10 @@
         "module_id": "m6-advanced"
       }
     ],
-    "xp_total": 28
+    "xp_total": 34
   },
   "work_files": [
-    "work/m1-classes-objects/m1-fix-self.py"
+    "work/m1-classes-objects/m1-fix-self.py",
+    "work/m1-classes-objects/m1-rectangle.py"
   ]
 }
