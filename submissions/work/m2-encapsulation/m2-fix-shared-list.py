@@ -3,15 +3,15 @@ class Team:
         self.name = name
         self.members = []
 
-    def add(self, member):
+    def join(self, member):
         self.members.append(member)
 
 
 red = Team("Red")
 blue = Team("Blue")
 
-red.add("Asha")
-blue.add("Ravi")
+red.join("Asha")
+blue.join("Ravi")
 
 print(red.members)
 print(blue.members)
